@@ -45,9 +45,9 @@ ________________________________________________________________________________
 
 4. Azure Windows Server Deployment
    
-Deployed a Windows Server virtual machine in Microsoft Azure. It will function as the security monitoring portion of the lab.
+* Deployed a Windows Server virtual machine in Microsoft Azure. It will function as the security monitoring portion of the lab.
 
-I titled the Virtual Machine as Windowslabserver
+* Name the Virtual Machine. I named it Windowslabserver
 
 The server was used to onboard, attack simulation, security monitoring and investigation.
 
@@ -55,13 +55,24 @@ The server was used to onboard, attack simulation, security monitoring and inves
 
    5. Microsoft Defender for Endpoint Onboarding
 
-      I was able to verify that Microsoft Defender for Endpoint was running on the Windows Server.
-      I utilized PowerShell to confirm the Advanced Threat Protection service was running and that the onboarding process was established.
+      Successfully verified that Microsoft Defender for Endpoint was running on the Windows Server.
+      
+      Utlilized PowerShell to confirm the Advanced Threat Protection service was running and that the onboarding process was established.
       
  <img width="1352" height="755" alt="image" src="https://github.com/user-attachments/assets/d92bb702-6bcc-42a4-8246-2831ce5ccd2e" />
 
 
+What I Learned
+- Gained hands-on experience creating and managing user accounts in Microsoft Entra ID to simulate employee identities within an organization.
+- Learned how Role-Based Access Control (RBAC) assigns permissions based on job responsibilities and supports the principle of least privilege.
+- Developed a better understanding of Azure built-in roles, including Reader, Contributor, Role-Based Access Control Administrator, and Security Operator.
+- Learned how security-specific roles can provide users with the permissions needed to monitor and manage security events without granting unnecessary administrative access.
+- Gained experience deploying a Windows Server virtual machine in Azure to serve as an environment for security monitoring and testing.
+- Learned how to verify Microsoft Defender for Endpoint onboarding and check the Advanced Threat Protection service status using PowerShell.
+- Strengthened my understanding of how identity management, access permissions, endpoint protection, and security monitoring work together to protect an organization's cloud environment.
 
+  
+Key Takeaway: This lab helped me understand how IAM and endpoint security work together in a cloud environment. I gained practical exposure to managing user identities, assigning role-based permissions, applying least privilege, deploying a Windows Server, and verifying endpoint protection through Microsoft Defender.
 
 
 
